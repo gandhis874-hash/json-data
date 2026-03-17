@@ -1,0 +1,695 @@
+[
+    {
+        "No.":1,
+        "Nama Lengkap":"Daffa Muhammad Khrisadi",
+        "NPM":24083010062,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":2,
+        "Nama Lengkap":"Daffa Qabus Siregar",
+        "NPM":24036010070,
+        "Fakultas":"FTS",
+        "Jurusan":"TEKNIK MESIN"
+    },
+    {
+        "No.":3,
+        "Nama Lengkap":"Raditya Danuartha Prayoga",
+        "NPM":24012010388,
+        "Fakultas":"FEB",
+        "Jurusan":"Manajemen"
+    },
+    {
+        "No.":4,
+        "Nama Lengkap":"Johanes Efata P Diaz P",
+        "NPM":24083010016,
+        "Fakultas":"FIK",
+        "Jurusan":"sains data"
+    },
+    {
+        "No.":5,
+        "Nama Lengkap":"Dwi Hani Putri",
+        "NPM":24043010163,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu Komunikasi"
+    },
+    {
+        "No.":6,
+        "Nama Lengkap":"muhammad zaki",
+        "NPM":24024010214,
+        "Fakultas":"FP",
+        "Jurusan":"Agribisnis"
+    },
+    {
+        "No.":7,
+        "Nama Lengkap":"Ananda Aqil Habibi",
+        "NPM":24014010080,
+        "Fakultas":"FEB",
+        "Jurusan":"Kewirausahaan"
+    },
+    {
+        "No.":8,
+        "Nama Lengkap":"Dzakiy Rafliansyaj Noor",
+        "NPM":24014010110,
+        "Fakultas":"FEB",
+        "Jurusan":"kewirausahaan"
+    },
+    {
+        "No.":9,
+        "Nama Lengkap":"Muhammad Baihaqi",
+        "NPM":24024010231,
+        "Fakultas":"FP",
+        "Jurusan":"Agribisnis"
+    },
+    {
+        "No.":10,
+        "Nama Lengkap":"Oktora",
+        "NPM":24036010108,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Mesin"
+    },
+    {
+        "No.":11,
+        "Nama Lengkap":"DAFA NIKO PRATAMA ",
+        "NPM":24045010027,
+        "Fakultas":"FISIP",
+        "Jurusan":"pariwisata "
+    },
+    {
+        "No.":12,
+        "Nama Lengkap":"Emma Egytha ",
+        "NPM":24071010193,
+        "Fakultas":"FH",
+        "Jurusan":"Ilmu Hukum"
+    },
+    {
+        "No.":13,
+        "Nama Lengkap":"Jogishwara",
+        "NPM":24083010107,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":14,
+        "Nama Lengkap":"Siva Ifin Azzahra",
+        "NPM":24083010121,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":15,
+        "Nama Lengkap":"Muhammad Pramadhan Alvino Sjam Lubis",
+        "NPM":24081010356,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika"
+    },
+    {
+        "No.":16,
+        "Nama Lengkap":"Keisya Agvenia Putri",
+        "NPM":23084010045,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital"
+    },
+    {
+        "No.":17,
+        "Nama Lengkap":"Beatrice Leila Tito Maheswari",
+        "NPM":23084010032,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital"
+    },
+    {
+        "No.":18,
+        "Nama Lengkap":"Rosyidatul Kamila ",
+        "NPM":23083010076,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":19,
+        "Nama Lengkap":"M. Wildan S.",
+        "NPM":24083010079,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":20,
+        "Nama Lengkap":"Gunawan Wibisono ",
+        "NPM":24081010047,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika "
+    },
+    {
+        "No.":21,
+        "Nama Lengkap":"Hafiz Shafa",
+        "NPM":24024010234,
+        "Fakultas":"FP",
+        "Jurusan":"agribisnis"
+    },
+    {
+        "No.":22,
+        "Nama Lengkap":"hilman isnaefi",
+        "NPM":24024010242,
+        "Fakultas":"FP",
+        "Jurusan":"agribisnis"
+    },
+    {
+        "No.":23,
+        "Nama Lengkap":"Mutiara Maulidya",
+        "NPM":24071010167,
+        "Fakultas":"FH",
+        "Jurusan":"Hukum"
+    },
+    {
+        "No.":24,
+        "Nama Lengkap":"Irene Azalia Putri D.",
+        "NPM":24012010403,
+        "Fakultas":"FEB",
+        "Jurusan":"Manajemen"
+    },
+    {
+        "No.":25,
+        "Nama Lengkap":"Selvy Dwi Yulita Sari",
+        "NPM":24083010095,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":26,
+        "Nama Lengkap":"Nabilla Roza Meyrina Yolanda ",
+        "NPM":24083010102,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":27,
+        "Nama Lengkap":"Mirza Nabil ",
+        "NPM":24082010129,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi "
+    },
+    {
+        "No.":28,
+        "Nama Lengkap":"Maureen Aliandri Leksmana",
+        "NPM":24084010035,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital"
+    },
+    {
+        "No.":29,
+        "Nama Lengkap":"Weka Wijaya",
+        "NPM":24081010142,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika"
+    },
+    {
+        "No.":30,
+        "Nama Lengkap":"amelia albana",
+        "NPM":24012010097,
+        "Fakultas":"FEB",
+        "Jurusan":"manajemen"
+    },
+    {
+        "No.":31,
+        "Nama Lengkap":"DEMAS ZHAFRAN ZHARIF ",
+        "NPM":23082010085,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi"
+    },
+    {
+        "No.":32,
+        "Nama Lengkap":"okky ryan putra aflah",
+        "NPM":25084010064,
+        "Fakultas":"FIK",
+        "Jurusan":"bisnis digital"
+    },
+    {
+        "No.":33,
+        "Nama Lengkap":"Muhammad N. Asruzzaman",
+        "NPM":24083010084,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":34,
+        "Nama Lengkap":"Revalina Hafizhah Salsabila ",
+        "NPM":23084010010,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital "
+    },
+    {
+        "No.":35,
+        "Nama Lengkap":"FIKRI FAIQ SHOLEKHUDIN",
+        "NPM":24084010038,
+        "Fakultas":"FIK",
+        "Jurusan":"BISNIS DIGITAL"
+    },
+    {
+        "No.":36,
+        "Nama Lengkap":"Antonio Bhahtyar",
+        "NPM":24081010290,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika"
+    },
+    {
+        "No.":37,
+        "Nama Lengkap":"Febriani Yolanda Tessalonika",
+        "NPM":24083010037,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":38,
+        "Nama Lengkap":"Muhammad Hafid Kurniawan ",
+        "NPM":25083010082,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":39,
+        "Nama Lengkap":"Muhammad Shaquille Syafiq",
+        "NPM":24083010071,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":40,
+        "Nama Lengkap":"Julia Naqibah",
+        "NPM":25084010008,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital"
+    },
+    {
+        "No.":41,
+        "Nama Lengkap":"Miftakhul Huda",
+        "NPM":25082010011,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi"
+    },
+    {
+        "No.":42,
+        "Nama Lengkap":"Muhammad Rizky Puspojati ",
+        "NPM":24081010019,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika"
+    },
+    {
+        "No.":43,
+        "Nama Lengkap":"Azizah Zahra",
+        "NPM":23084010040,
+        "Fakultas":"FIK",
+        "Jurusan":"Bisnis Digital"
+    },
+    {
+        "No.":44,
+        "Nama Lengkap":"Muhammad Rafi Fahrezi",
+        "NPM":24082010099,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi"
+    },
+    {
+        "No.":45,
+        "Nama Lengkap":"Dwi Rahmawati ",
+        "NPM":24081010106,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika "
+    },
+    {
+        "No.":46,
+        "Nama Lengkap":"Khalila Aulya ",
+        "NPM":25082010027,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi "
+    },
+    {
+        "No.":47,
+        "Nama Lengkap":"Cinta Cahyaning Rantri ",
+        "NPM":25082010043,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi "
+    },
+    {
+        "No.":48,
+        "Nama Lengkap":"Adjeng Mustikaningrum ",
+        "NPM":24083010116,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data "
+    },
+    {
+        "No.":49,
+        "Nama Lengkap":"Auliya Zahroh",
+        "NPM":24083010061,
+        "Fakultas":"FK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":50,
+        "Nama Lengkap":"Marza Talitha Zahara Putriguna",
+        "NPM":24033010092,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknologi Pangan"
+    },
+    {
+        "No.":51,
+        "Nama Lengkap":"Nadhifa Noor Losita ",
+        "NPM":24033010154,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknologi Pangan "
+    },
+    {
+        "No.":52,
+        "Nama Lengkap":"Raissa",
+        "NPM":24083010031,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":53,
+        "Nama Lengkap":"MUHAMMAD ALI HANAFIAH AKBAR",
+        "NPM":25082010105,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi"
+    },
+    {
+        "No.":54,
+        "Nama Lengkap":"Febrilliany Azizah Nur Arif ",
+        "NPM":24033010105,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknologi Pangan"
+    },
+    {
+        "No.":55,
+        "Nama Lengkap":"Vionna Agustya ",
+        "NPM":24033010098,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknologi Pangan "
+    },
+    {
+        "No.":56,
+        "Nama Lengkap":"Fitrada Adiaksa",
+        "NPM":24034010135,
+        "Fakultas":"FEB",
+        "Jurusan":"Manajemen"
+    },
+    {
+        "No.":57,
+        "Nama Lengkap":"Hikmal Akbar Habibie",
+        "NPM":24034010002,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Lingkungan"
+    },
+    {
+        "No.":58,
+        "Nama Lengkap":"Atha Syakira ",
+        "NPM":24033010100,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknologi Pangan"
+    },
+    {
+        "No.":59,
+        "Nama Lengkap":"dimas ahmad",
+        "NPM":25082010183,
+        "Fakultas":"FIK",
+        "Jurusan":"sistem informasi "
+    },
+    {
+        "No.":60,
+        "Nama Lengkap":"Dewi Masyithoh",
+        "NPM":25043010201,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu Konunikasi"
+    },
+    {
+        "No.":61,
+        "Nama Lengkap":"Violin Chantika Ardianisya ",
+        "NPM":24083010043,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":62,
+        "Nama Lengkap":"Putri Zulfiana ",
+        "NPM":25043010246,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu Komunikasi "
+    },
+    {
+        "No.":63,
+        "Nama Lengkap":"Nadea Shafa Kayla",
+        "NPM":25043010229,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu Komunikasi"
+    },
+    {
+        "No.":64,
+        "Nama Lengkap":"Maulida Rahmania",
+        "NPM":24043010341,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu komunikasi"
+    },
+    {
+        "No.":65,
+        "Nama Lengkap":"Jelita Krista",
+        "NPM":25025010081,
+        "Fakultas":"FP",
+        "Jurusan":"Agroteknologi "
+    },
+    {
+        "No.":66,
+        "Nama Lengkap":"Trihanda Roidah Syahira ",
+        "NPM":25081010125,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika "
+    },
+    {
+        "No.":67,
+        "Nama Lengkap":"Raihan Mufid",
+        "NPM":24083010056,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":68,
+        "Nama Lengkap":"Muhammad Farhad Ihtada",
+        "NPM":2581010282,
+        "Fakultas":"FIK",
+        "Jurusan":"Informatika"
+    },
+    {
+        "No.":69,
+        "Nama Lengkap":"Mohammad Alimun Hakim ",
+        "NPM":24083010017,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":70,
+        "Nama Lengkap":"Adelita Eka Putri I",
+        "NPM":25043010245,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu komunikasi "
+    },
+    {
+        "No.":71,
+        "Nama Lengkap":"Putri",
+        "NPM":21041010300,
+        "Fakultas":"FISIP",
+        "Jurusan":"Administrasi Publik "
+    },
+    {
+        "No.":72,
+        "Nama Lengkap":"Ahmad Kenzy Farzaq",
+        "NPM":24083010054,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":73,
+        "Nama Lengkap":"Lilis",
+        "NPM":21041010122,
+        "Fakultas":"FISIP",
+        "Jurusan":"Administrasi Publik"
+    },
+    {
+        "No.":74,
+        "Nama Lengkap":"Maresca Nisrina Naziha ",
+        "NPM":25047010024,
+        "Fakultas":"FISIP",
+        "Jurusan":"BISPRO "
+    },
+    {
+        "No.":75,
+        "Nama Lengkap":"Velisia febiana ndiken",
+        "NPM":25045010135,
+        "Fakultas":"FISIP",
+        "Jurusan":"Pariwisata"
+    },
+    {
+        "No.":76,
+        "Nama Lengkap":"Nur Revi Firdausi Nuzula",
+        "NPM":25047010019,
+        "Fakultas":"FISIP",
+        "Jurusan":"Ilmu Komunikasi"
+    },
+    {
+        "No.":77,
+        "Nama Lengkap":"Della",
+        "NPM":24032010114,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri"
+    },
+    {
+        "No.":78,
+        "Nama Lengkap":"Desvigeil Angel Stylma",
+        "NPM":24032010112,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri"
+    },
+    {
+        "No.":79,
+        "Nama Lengkap":"Melisa Olivia",
+        "NPM":24032010133,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri"
+    },
+    {
+        "No.":80,
+        "Nama Lengkap":"Fayi' Alifia",
+        "NPM":24042910367,
+        "Fakultas":"FISIP",
+        "Jurusan":"Administrasi Binis"
+    },
+    {
+        "No.":81,
+        "Nama Lengkap":"Achmad Syafri Ramdani",
+        "NPM":24036010107,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Mesin"
+    },
+    {
+        "No.":82,
+        "Nama Lengkap":"Giga apta pandya",
+        "NPM":25036010084,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik mesin"
+    },
+    {
+        "No.":83,
+        "Nama Lengkap":"vera",
+        "NPM":22032010213,
+        "Fakultas":"FTS",
+        "Jurusan":"teknik industri "
+    },
+    {
+        "No.":84,
+        "Nama Lengkap":"Yasmin Nuwwara Khalisha",
+        "NPM":22051010064,
+        "Fakultas":"FAD",
+        "Jurusan":"Arsitektur"
+    },
+    {
+        "No.":85,
+        "Nama Lengkap":"nurlintang ",
+        "NPM":22051010042,
+        "Fakultas":"FAD",
+        "Jurusan":"arsitektur"
+    },
+    {
+        "No.":86,
+        "Nama Lengkap":"Aulia Rosa",
+        "NPM":21031010078,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Kimia"
+    },
+    {
+        "No.":87,
+        "Nama Lengkap":"zaraaa",
+        "NPM":25032010031,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik industri"
+    },
+    {
+        "No.":88,
+        "Nama Lengkap":"Bima Ardiansyah Nugraha ",
+        "NPM":23032010109,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik industri "
+    },
+    {
+        "No.":89,
+        "Nama Lengkap":"Reyza restian saputra",
+        "NPM":25051010105,
+        "Fakultas":"FAD",
+        "Jurusan":"ARSITEKTUR"
+    },
+    {
+        "No.":90,
+        "Nama Lengkap":"Abiyyu",
+        "NPM":23032010077,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri "
+    },
+    {
+        "No.":91,
+        "Nama Lengkap":"Andika Sahrur",
+        "NPM":23032010115,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri"
+    },
+    {
+        "No.":92,
+        "Nama Lengkap":"Ilham Firdaus Alwahaty",
+        "NPM":24051010101,
+        "Fakultas":"FAD",
+        "Jurusan":"Arsitektur"
+    },
+    {
+        "No.":93,
+        "Nama Lengkap":"Yogha Pangestu",
+        "NPM":22071010247,
+        "Fakultas":"FH",
+        "Jurusan":"Ilmu Hukum"
+    },
+    {
+        "No.":94,
+        "Nama Lengkap":"Dimas",
+        "NPM":23082010065,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi"
+    },
+    {
+        "No.":95,
+        "Nama Lengkap":"Yuana Istiqomah Dwi Koesmawati ",
+        "NPM":22082010005,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi "
+    },
+    {
+        "No.":96,
+        "Nama Lengkap":"Tria",
+        "NPM":22032010115,
+        "Fakultas":"FTS",
+        "Jurusan":"Teknik Industri"
+    },
+    {
+        "No.":97,
+        "Nama Lengkap":"Rizky Tri Aji Setiawan ",
+        "NPM":23082010062,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem Informasi "
+    },
+    {
+        "No.":98,
+        "Nama Lengkap":"Fabio Arayya Pratama",
+        "NPM":24083010064,
+        "Fakultas":"FIK",
+        "Jurusan":"Sains Data"
+    },
+    {
+        "No.":99,
+        "Nama Lengkap":"Wafa Aridinata Al Subaidi ",
+        "NPM":25082010065,
+        "Fakultas":"FIK",
+        "Jurusan":"Sistem informasi "
+    }
+]
